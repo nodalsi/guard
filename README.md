@@ -1,3 +1,5 @@
+<p align="center"><img src="media/nodal-guard.png" alt="Nodal Guard: a red shield with a check mark next to the three things it blocks: unlimited approvals, approvals to plain wallets, more leaving than declared. Status: built, not released." width="100%"></p>
+
 # Nodal Guard
 
 *Built, not released*
