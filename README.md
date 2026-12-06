@@ -1,4 +1,4 @@
-<p align="center"><img src="media/nodal-guard.png" alt="Nodal Guard: a red shield with a check mark next to the three things it blocks: unlimited approvals, approvals to plain wallets, more leaving than declared. Status: built, not released." width="100%"></p>
+<p align="center"><img src="media/guard.webp" alt="Screenshot of nodaltrace.si/safety: "Nodal Guard checks every step" with the three checks (unlimited approvals, approvals to plain wallets, more leaving than declared) and a concept preview of an unlimited approval blocked by Nodal Guard." width="100%"></p>
 
 # Nodal Guard
 
