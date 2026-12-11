@@ -2,7 +2,7 @@
 
 # Nodal Guard
 
-*Built, not released*
+*Launching soon*
 
 [nodaltrace.si](https://nodaltrace.si) &nbsp;·&nbsp; [X @Nodaltracesi](https://x.com/Nodaltracesi) &nbsp;·&nbsp; [Telegram](https://t.me/nodalportal)
 
